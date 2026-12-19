@@ -1,0 +1,42 @@
+[
+  {
+    "event_type": "JOINER",
+    "timestamp": "2026-12-19T09:00:00Z",
+    "worker_id": "EMP-1001",
+    "email": "sam.rivera@example.com",
+    "department": "Engineering",
+    "title": "Staff IAM Engineer",
+    "worker_type": "FTE",
+    "status": "ACTIVE"
+  },
+  {
+    "event_type": "MOVER",
+    "timestamp": "2026-12-19T10:15:00Z",
+    "worker_id": "EMP-1002",
+    "email": "alex.chen@example.com",
+    "department": "Product",
+    "title": "Product Manager",
+    "worker_type": "FTE",
+    "status": "ACTIVE"
+  },
+  {
+    "event_type": "JIT_REQUEST",
+    "timestamp": "2026-12-19T11:00:00Z",
+    "worker_id": "EMP-1001",
+    "email": "sam.rivera@example.com",
+    "requested_role": "Google-Super-Admin-JIT",
+    "ticket_id": "SEC-4092",
+    "approved_by": "security.approver@example.com",
+    "ttl_hours": 2
+  },
+  {
+    "event_type": "LEAVER",
+    "timestamp": "2026-12-19T13:00:00Z",
+    "worker_id": "EMP-1003",
+    "email": "jordan.taylor@example.com",
+    "department": "Finance",
+    "title": "Senior Accountant",
+    "worker_type": "FTE",
+    "status": "TERMINATED"
+  }
+]

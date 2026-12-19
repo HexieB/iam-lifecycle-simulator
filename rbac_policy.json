@@ -1,0 +1,54 @@
+{
+  "birthright_okta_groups": [
+    "Okta-All-Employees",
+    "App-Google-Workspace",
+    "App-Slack"
+  ],
+  "role_mappings": {
+    "Engineering:Staff IAM Engineer": {
+      "okta_groups": [
+        "Okta-Eng-All",
+        "Okta-Security-IAM",
+        "AWS-IAM-ReadOnly"
+      ],
+      "google_ou": "/Employees/Engineering/Security",
+      "google_groups": [
+        "eng-all@example.com",
+        "iam-team@example.com"
+      ]
+    },
+    "Finance:Senior Accountant": {
+      "okta_groups": [
+        "Okta-Finance-All",
+        "App-ERP-SOX"
+      ],
+      "google_ou": "/Employees/Finance",
+      "google_groups": [
+        "finance-all@example.com",
+        "sox-controls@example.com"
+      ]
+    },
+    "Product:Product Manager": {
+      "okta_groups": [
+        "Okta-Product-All",
+        "App-Jira-Admin"
+      ],
+      "google_ou": "/Employees/Product",
+      "google_groups": [
+        "product-all@example.com"
+      ]
+    }
+  },
+  "jit_elevated_roles": {
+    "Google-Super-Admin-JIT": {
+      "max_ttl_hours": 2,
+      "requires_approval": true,
+      "session_recording": true
+    },
+    "Okta-Org-Admin-JIT": {
+      "max_ttl_hours": 2,
+      "requires_approval": true,
+      "session_recording": true
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "alex.chen@example.com": {
+    "id": "00u1a2b3c4d5e6f7g8h9",
+    "status": "ACTIVE",
+    "okta_groups": [
+      "Okta-All-Employees",
+      "App-Google-Workspace",
+      "App-Slack",
+      "Okta-Finance-All",
+      "App-ERP-SOX"
+    ],
+    "google_ou": "/Employees/Finance",
+    "google_groups": [
+      "finance-all@example.com",
+      "sox-controls@example.com"
+    ],
+    "active_sessions": 2,
+    "oauth_tokens": ["Slack", "Zoom", "ERP"]
+  },
+  "jordan.taylor@example.com": {
+    "id": "00u9h8g7f6e5d4c3b2a1",
+    "status": "ACTIVE",
+    "okta_groups": [
+      "Okta-All-Employees",
+      "App-Google-Workspace",
+      "Okta-Finance-All",
+      "App-ERP-SOX"
+    ],
+    "google_ou": "/Employees/Finance",
+    "google_groups": [
+      "finance-all@example.com",
+      "sox-controls@example.com"
+    ],
+    "active_sessions": 3,
+    "oauth_tokens": ["Google-Drive-Desktop", "Slack", "ERP"]
+  }
+}

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+audit_trail.json
+mock_directory_post_sync.json
